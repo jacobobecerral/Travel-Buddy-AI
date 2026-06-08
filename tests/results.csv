@@ -1,0 +1,5 @@
+id,destino,dias,presupuesto,divisa,cobertura,ive_ok,total_estimado,margen,formato_ok,n_dias_md,latency_ms,tokens,provider,request_id
+01-madrid-1d-easy,Madrid,1,100,EUR,actividades_y_comidas,OK,45.00,55.00,OK,1,2418,476,foundry,c3064726
+02-paris-3d-med,París,3,500,EUR,actividades_y_comidas,OK,258.00,242.00,OK,3,9704,618,foundry,fdcdb9c1
+03-lisboa-2d-low,Lisboa,2,150,EUR,actividades_y_comidas,OK,48.00,102.00,OK,2,3401,540,foundry,68a8347d
+04-tokio-5d-med,Tokio y Kioto,5,1500,EUR,actividades_y_comidas,OK,140.00,1360.00,OK,5,8960,737,foundry,32315016
